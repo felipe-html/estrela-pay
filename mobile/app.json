@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "EstrelaPay",
+    "slug": "estrelapay",
+    "owner": "felipeoliveira_95",
+    "version": "1.0.0",
+    "platforms": ["android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#070b1c",
+    "primaryColor": "#070b1c",
+    "icon": "./assets/images/icon.png",
+    "scheme": "estrelapay",
+    "android": {
+      "package": "com.felipeoliveira95.estrelapay",
+      "permissions": ["android.permission.NFC", "android.permission.VIBRATE"],
+      "adaptiveIcon": {
+        "backgroundColor": "#070b1c",
+        "foregroundImage": "./assets/images/adaptive-icon-foreground.png",
+        "backgroundImage": "./assets/images/adaptive-icon-background.png",
+        "monochromeImage": "./assets/images/adaptive-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#070b1c",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200
+        }
+      ],
+      ["expo-status-bar", { "style": "light" }],
+      "react-native-nfc-manager"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ca18cab7-44c5-484d-8b31-f1a3a3b67b92"
+      }
+    }
+  }
+}
